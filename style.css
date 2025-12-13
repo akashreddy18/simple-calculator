@@ -1,5 +1,7 @@
 
 body {
+      margin: 0;
+      font-family: Arial, sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -8,6 +10,10 @@ body {
 }
 
 .calculator {
+     width: 100%;
+  max-width: 400px; 
+  margin: 0 auto;   
+  padding: 10px;
     width: 260px;
     padding: 20px;
     background: #fff;
@@ -60,3 +66,4 @@ button.equal {
 button.zero {
     grid-column: span 4;
 }
+
